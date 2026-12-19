@@ -1,0 +1,190 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 360 330">
+
+    <style>
+
+        .tail {
+            transform-origin: 239px 265px;
+            animation: wag 2s ease-in-out infinite;
+        }
+
+        .eye {
+            transform-box: fill-box;
+            transform-origin: center;
+            animation: blink 5s infinite;
+        }
+
+        @keyframes wag {
+            0%,100% {
+                transform: rotate(-5deg);
+            }
+
+            50% {
+                transform: rotate(8deg);
+            }
+        }
+
+        @keyframes blink {
+            0%,44%,48%,100% {
+                transform: scaleY(1);
+            }
+
+            46% {
+                transform: scaleY(.1);
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            .tail,.eye {
+                animation:none;
+            }
+        }
+
+    
+.tail { animation: natural-wag 5s ease-in-out infinite; }
+.eye { animation: natural-blink 9s infinite; }
+.head { transform-origin: 180px 215px; animation: head-tilt 8s ease-in-out infinite; }
+.ears { transform-origin: 180px 95px; animation: ear-twitch 7s ease-in-out infinite; }
+.paw { transform-origin: 125px 270px; animation: greeting 9s ease-in-out infinite; }
+@keyframes natural-wag { 0%,100% {transform:rotate(0deg)} 20% {transform:rotate(4deg)} 38% {transform:rotate(-3deg)} 55% {transform:rotate(6deg)} 75% {transform:rotate(-2deg)} }
+@keyframes natural-blink { 0%,19%,22%,59%,62%,65%,68%,100% {transform:scaleY(1)} 20%,60%,66% {transform:scaleY(.08)} }
+@keyframes head-tilt { 0%,20%,70%,100% {transform:rotate(0deg)} 42% {transform:rotate(-4deg)} 55% {transform:rotate(2deg)} }
+@keyframes ear-twitch { 0%,35%,45%,100% {transform:rotate(0deg)} 39% {transform:rotate(-2deg)} 42% {transform:rotate(2deg)} }
+@keyframes greeting { 0%,5%,30%,100% {transform:rotate(0deg)} 12%,24% {transform:rotate(-25deg)} 18% {transform:rotate(-12deg)} }
+@media(prefers-reduced-motion:reduce) { .tail,.eye,.head,.ears,.paw { animation:none!important; } }
+</style>
+
+    <!-- Sombra -->
+
+    <ellipse cx="180" cy="302"
+             rx="105" ry="14"
+             fill="#241c42"
+             opacity=".55"/>
+
+    <!-- Cauda -->
+
+    <path class="tail"
+          d="M239 265 Q325 275 305 212 Q297 195 283 206"
+          fill="none"
+          stroke="#f4edf9"
+          stroke-width="23"
+          stroke-linecap="round"/>
+
+    <!-- Moletom -->
+
+    <path d="M125 210 Q100 232 105 281 Q180 310 255 281 Q260 233 232 210"
+          fill="#9573de"
+          stroke="#342653"
+          stroke-width="5"/>
+
+    <path d="M131 228 Q180 260 229 228 M166 250 L159 274 M194 250 L201 274"
+          fill="none"
+          stroke="#e8ddff"
+          stroke-width="5"
+          stroke-linecap="round"/>
+
+    <g class="head"><g class="ears"><!-- Orelhas -->
+
+    <path d="M93 118 L75 33 Q73 20 89 27 L147 70 M213 70 L271 27 Q287 20 285 35 L267 118"
+          fill="#fff7f4"
+          stroke="#342653"
+          stroke-width="5"
+          stroke-linejoin="round"/>
+
+    <path d="M94 50 L105 93 L133 74 M266 50 L255 93 L227 74"
+          fill="#c5a6ef"/>
+
+    </g><!-- Rosto -->
+
+    <ellipse cx="180" cy="146"
+             rx="103" ry="88"
+             fill="#fff7f4"
+             stroke="#342653"
+             stroke-width="5"/>
+
+    <path d="M152 64 Q180 83 209 64 Q204 98 181 105 Q158 98 152 64"
+          fill="#d5c0f4"/>
+
+    <!-- Fones -->
+
+    <path d="M78 132 Q71 42 180 42 Q289 42 282 132"
+          fill="none"
+          stroke="#493369"
+          stroke-width="12"/>
+
+    <rect x="66" y="121"
+          width="26" height="62"
+          rx="13"
+          fill="#aa8aef"
+          stroke="#342653"
+          stroke-width="4"/>
+
+    <rect x="268" y="121"
+          width="26" height="62"
+          rx="13"
+          fill="#aa8aef"
+          stroke="#342653"
+          stroke-width="4"/>
+
+    <!-- Olhos animados -->
+
+    <g class="eye">
+
+        <ellipse cx="136" cy="148"
+                 rx="15" ry="22"
+                 fill="#493369"/>
+
+        <circle cx="131" cy="140"
+                r="5"
+                fill="white"/>
+
+    </g>
+
+    <g class="eye">
+
+        <ellipse cx="224" cy="148"
+                 rx="15" ry="22"
+                 fill="#493369"/>
+
+        <circle cx="219" cy="140"
+                r="5"
+                fill="white"/>
+
+    </g>
+
+    <!-- Bochechas -->
+
+    <ellipse cx="112" cy="181"
+             rx="17" ry="8"
+             fill="#edb9d3"/>
+
+    <ellipse cx="248" cy="181"
+             rx="17" ry="8"
+             fill="#edb9d3"/>
+
+    <!-- Nariz e boca -->
+
+    <path d="M173 173 Q180 167 187 173 L180 180 Z"
+          fill="#916595"/>
+
+    <path d="M180 180 Q172 194 163 184 M180 180 Q188 194 197 184"
+          fill="none"
+          stroke="#493369"
+          stroke-width="3"
+          stroke-linecap="round"/>
+
+    </g><!-- Bolsa -->
+
+    <path d="M217 239 L245 278"
+          stroke="#594179"
+          stroke-width="8"/>
+
+    <rect x="215" y="261"
+          width="42" height="31"
+          rx="8"
+          fill="#c8b2f4"
+          stroke="#493369"
+          stroke-width="3"/>
+
+<g class="paw"><path d="M124 274 Q98 252 99 227" fill="none" stroke="#342653" stroke-width="26" stroke-linecap="round"/><path d="M124 274 Q98 252 99 227" fill="none" stroke="#9573de" stroke-width="19" stroke-linecap="round"/><ellipse cx="99" cy="222" rx="13" ry="15" fill="#fff7f4" stroke="#342653" stroke-width="3"/></g></svg>

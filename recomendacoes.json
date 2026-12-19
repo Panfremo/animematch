@@ -1,0 +1,1013 @@
+{
+  "perfis": [
+    {
+      "perfil": "Perfil 1",
+      "favoritos": [
+        {
+          "id": 16498,
+          "titulo": "Shingeki no Kyojin",
+          "genero": "Action, Drama, Fantasy, Shounen, Super Power",
+          "tipo": "TV"
+        },
+        {
+          "id": 2952,
+          "titulo": "Final Fantasy VII: Advent Children Complete",
+          "genero": "Action, Fantasy, Super Power",
+          "tipo": "OVA"
+        },
+        {
+          "id": 30654,
+          "titulo": "Ansatsu Kyoushitsu (TV) 2nd Season",
+          "genero": "Action, Comedy, School, Shounen",
+          "tipo": "TV"
+        },
+        {
+          "id": 5114,
+          "titulo": "Fullmetal Alchemist: Brotherhood",
+          "genero": "Action, Adventure, Drama, Fantasy, Magic, Military, Shounen",
+          "tipo": "TV"
+        }
+      ],
+      "recomendacoes": [
+        {
+          "id": 12859,
+          "titulo": "One Piece Film: Z",
+          "genero": "Ação, Aventura, Comédia, Drama, Fantasia, Shounen",
+          "tipo": "Filme",
+          "nota": 9.06,
+          "titulo_original": "One Piece Film: Z",
+          "genero_original": "Action, Adventure, Comedy, Drama, Fantasy, Shounen",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx12859-uQFENDPzMWz6.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/12859-XjlBW6o2YwUb.jpg",
+          "nota_geral": 8.39
+        },
+        {
+          "id": 4155,
+          "titulo": "One Piece Film: Strong World",
+          "genero": "Ação, Aventura, Comédia, Drama, Fantasia, Shounen",
+          "tipo": "Filme",
+          "nota": 9.0,
+          "titulo_original": "One Piece Film: Strong World",
+          "genero_original": "Action, Adventure, Comedy, Drama, Fantasy, Shounen",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx4155-P5TDf6t6qFwX.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/4155-2PkLjTHddz2s.jpg",
+          "nota_geral": 8.42
+        },
+        {
+          "id": 20583,
+          "titulo": "HAIKYU!!",
+          "genero": "Comédia, Drama, Escolar, Shounen, Esportes",
+          "tipo": "Série",
+          "nota": 8.97,
+          "titulo_original": "Haikyuu!!",
+          "genero_original": "Comedy, Drama, School, Shounen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20464-ooZUyBe4ptp9.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20464-PpYjO9cPN1gs.jpg",
+          "nota_geral": 8.68
+        },
+        {
+          "id": 5258,
+          "titulo": "Hajime no Ippo: The Fighting! New Challenger",
+          "genero": "Comédia, Drama, Shounen, Esportes",
+          "tipo": "Série",
+          "nota": 8.96,
+          "titulo_original": "Hajime no Ippo: New Challenger",
+          "genero_original": "Comedy, Drama, Shounen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5258-Qn6GBiSY57iT.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/5258-sVUejsZEekdD.jpg",
+          "nota_geral": 8.75
+        },
+        {
+          "id": 10162,
+          "titulo": "Bunny Drop",
+          "genero": "Josei, Cotidiano",
+          "tipo": "Série",
+          "nota": 8.96,
+          "titulo_original": "Usagi Drop",
+          "genero_original": "Josei, Slice of Life",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10162-w4SG5oQSQwMn.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/10162-CHoa4mll25WM.png",
+          "nota_geral": 8.56
+        },
+        {
+          "id": 263,
+          "titulo": "Hajime no Ippo: The Fighting!",
+          "genero": "Comédia, Drama, Shounen, Esportes",
+          "tipo": "Série",
+          "nota": 8.91,
+          "titulo_original": "Hajime no Ippo",
+          "genero_original": "Comedy, Drama, Shounen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx263-ivVyn9xAgwSZ.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/263-8Zejtdb3r2bI.jpg",
+          "nota_geral": 8.83
+        },
+        {
+          "id": 19647,
+          "titulo": "Hajime No Ippo: The Fighting! - Rising -",
+          "genero": "Comédia, Drama, Shounen, Esportes",
+          "tipo": "Série",
+          "nota": 8.9,
+          "titulo_original": "Hajime no Ippo: Rising",
+          "genero_original": "Comedy, Drama, Shounen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx19647-cIy7ShTL6e9h.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/19647-yJfiQb4GchCg.jpg",
+          "nota_geral": 8.68
+        },
+        {
+          "id": 28891,
+          "titulo": "HAIKYU!! 2nd Season",
+          "genero": "Comédia, Drama, Escolar, Shounen, Esportes",
+          "tipo": "Série",
+          "nota": 8.9,
+          "titulo_original": "Haikyuu!! Second Season",
+          "genero_original": "Comedy, Drama, School, Shounen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20992-aHgNbcalVEqk.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20992-QMdqxEjAIAit.jpg",
+          "nota_geral": 8.93
+        },
+        {
+          "id": 2966,
+          "titulo": "Spice and Wolf",
+          "genero": "Aventura, Fantasia, Histórico, Romance",
+          "tipo": "Série",
+          "nota": 8.9,
+          "titulo_original": "Ookami to Koushinryou",
+          "genero_original": "Adventure, Fantasy, Historical, Romance",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx2966-AEULMyYA9WKb.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/2966-h1ZiL7o7oYPs.jpg",
+          "nota_geral": 8.37
+        },
+        {
+          "id": 16782,
+          "titulo": "The Garden of Words",
+          "genero": "Drama, Psicológico, Romance, Cotidiano",
+          "tipo": "Filme",
+          "nota": 8.88,
+          "titulo_original": "Kotonoha no Niwa",
+          "genero_original": "Drama, Psychological, Romance, Slice of Life",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16782-qpFGk18UqaHn.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16782.jpg",
+          "nota_geral": 8.35
+        }
+      ],
+      "generos_favoritos": [
+        "Ação",
+        "Fantasia",
+        "Shounen"
+      ]
+    },
+    {
+      "perfil": "Perfil 2",
+      "favoritos": [
+        {
+          "id": 10379,
+          "titulo": "Natsume Yuujinchou San",
+          "genero": "Drama, Fantasy, Shoujo, Slice of Life, Supernatural",
+          "tipo": "TV"
+        },
+        {
+          "id": 13663,
+          "titulo": "To LOVE-Ru Darkness",
+          "genero": "Comedy, Ecchi, Harem, Romance, School, Sci-Fi, Shounen",
+          "tipo": "TV"
+        },
+        {
+          "id": 16009,
+          "titulo": "Kamisama no Inai Nichiyoubi",
+          "genero": "Fantasy, Mystery",
+          "tipo": "TV"
+        },
+        {
+          "id": 7724,
+          "titulo": "Shiki",
+          "genero": "Mystery, Supernatural, Thriller, Vampire",
+          "tipo": "TV"
+        }
+      ],
+      "recomendacoes": [
+        {
+          "id": 139,
+          "titulo": "HUNTER×HUNTER: Greed Island Final",
+          "genero": "Ação, Aventura, Shounen, Superpoderes",
+          "tipo": "OVA",
+          "nota": 8.87,
+          "titulo_original": "Hunter x Hunter: Greed Island Final",
+          "genero_original": "Action, Adventure, Shounen, Super Power",
+          "tipo_original": "OVA",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx139-qiFhjx4o1sKI.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/139-3rPUPc2yOJck.jpg",
+          "nota_geral": 8.41
+        },
+        {
+          "id": 853,
+          "titulo": "Ouran High School Host Club",
+          "genero": "Comédia, Harém, Romance, Escolar, Shoujo",
+          "tipo": "Série",
+          "nota": 8.84,
+          "titulo_original": "Ouran Koukou Host Club",
+          "genero_original": "Comedy, Harem, Romance, School, Shoujo",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx853-fiUtW8yohsSF.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/853-03VYT300hMaf.jpg",
+          "nota_geral": 8.39
+        },
+        {
+          "id": 32281,
+          "titulo": "Your Name.",
+          "genero": "Drama, Romance, Escolar, Sobrenatural",
+          "tipo": "Filme",
+          "nota": 8.83,
+          "titulo_original": "Kimi no Na wa.",
+          "genero_original": "Drama, Romance, School, Supernatural",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21519-SUo3ZQuCbYhJ.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21519-1ayMXgNlmByb.jpg",
+          "nota_geral": 9.37
+        },
+        {
+          "id": 136,
+          "titulo": "Hunter x Hunter",
+          "genero": "Ação, Aventura, Shounen, Superpoderes",
+          "tipo": "Série",
+          "nota": 8.8,
+          "titulo_original": "Hunter x Hunter",
+          "genero_original": "Action, Adventure, Shounen, Super Power",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx136-gj0bbCpDNrKG.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/136-uHALFo2vGOGd.jpg",
+          "nota_geral": 8.48
+        },
+        {
+          "id": 4155,
+          "titulo": "One Piece Film: Strong World",
+          "genero": "Ação, Aventura, Comédia, Drama, Fantasia, Shounen",
+          "tipo": "Filme",
+          "nota": 8.71,
+          "titulo_original": "One Piece Film: Strong World",
+          "genero_original": "Action, Adventure, Comedy, Drama, Fantasy, Shounen",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx4155-P5TDf6t6qFwX.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/4155-2PkLjTHddz2s.jpg",
+          "nota_geral": 8.42
+        },
+        {
+          "id": 877,
+          "titulo": "NANA",
+          "genero": "Comédia, Drama, Música, Romance, Shoujo, Cotidiano",
+          "tipo": "Série",
+          "nota": 8.68,
+          "titulo_original": "Nana",
+          "genero_original": "Comedy, Drama, Music, Romance, Shoujo, Slice of Life",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx877-6BUYEWp8By8j.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/877-5yVMHXHApFzf.jpg",
+          "nota_geral": 8.55
+        },
+        {
+          "id": 9252,
+          "titulo": "Broken Blade 3",
+          "genero": "Ação, Fantasia, Mecha, Militar, Shounen",
+          "tipo": "Filme",
+          "nota": 8.65,
+          "titulo_original": "Break Blade 3: Kyoujin no Ato",
+          "genero_original": "Action, Fantasy, Mecha, Military, Shounen",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx9252-DaJ0C9Bwucr9.jpg",
+          "banner": null,
+          "nota_geral": 7.94
+        },
+        {
+          "id": 34240,
+          "titulo": "Shelter",
+          "genero": "Música, Ficção científica",
+          "tipo": "Musical",
+          "nota": 8.63,
+          "titulo_original": "Shelter",
+          "genero_original": "Music, Sci-Fi",
+          "tipo_original": "Music",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx97731-gYxm0WorfNPM.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97731-4M6wls7IOoQA.jpg",
+          "nota_geral": 8.38
+        },
+        {
+          "id": 9465,
+          "titulo": "Broken Blade 4",
+          "genero": "Ação, Fantasia, Mecha, Militar, Shounen",
+          "tipo": "Filme",
+          "nota": 8.6,
+          "titulo_original": "Break Blade 4: Sanka no Chi",
+          "genero_original": "Action, Fantasy, Mecha, Military, Shounen",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b9465-emIVntmibiti.jpg",
+          "banner": null,
+          "nota_geral": 7.99
+        },
+        {
+          "id": 10800,
+          "titulo": "Chihayafuru",
+          "genero": "Drama, Jogos, Josei, Cotidiano, Esportes",
+          "tipo": "Série",
+          "nota": 8.58,
+          "titulo_original": "Chihayafuru",
+          "genero_original": "Drama, Game, Josei, Slice of Life, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx10800-hofcUL0YEL7O.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/10800-hcHzj4rkDQzG.jpg",
+          "nota_geral": 8.32
+        }
+      ],
+      "generos_favoritos": [
+        "Fantasia",
+        "Sobrenatural",
+        "Mistério"
+      ]
+    },
+    {
+      "perfil": "Perfil 3",
+      "favoritos": [
+        {
+          "id": 12113,
+          "titulo": "Berserk: Ougon Jidai-hen II - Doldrey Kouryaku",
+          "genero": "Action, Adventure, Demons, Drama, Fantasy, Horror, Military, Seinen, Supernatural",
+          "tipo": "Movie"
+        },
+        {
+          "id": 19221,
+          "titulo": "Ore no Nounai Sentakushi ga, Gakuen Love Comedy wo Zenryoku de Jama Shiteiru",
+          "genero": "Comedy, Romance, School",
+          "tipo": "TV"
+        },
+        {
+          "id": 1482,
+          "titulo": "D.Gray-man",
+          "genero": "Action, Adventure, Comedy, Shounen",
+          "tipo": "TV"
+        },
+        {
+          "id": 6880,
+          "titulo": "Deadman Wonderland",
+          "genero": "Action, Horror, Sci-Fi",
+          "tipo": "TV"
+        }
+      ],
+      "recomendacoes": [
+        {
+          "id": 7472,
+          "titulo": "Gintama - The Movie",
+          "genero": "Ação, Comédia, Histórico, Paródia, Samurai, Ficção científica, Shounen",
+          "tipo": "Filme",
+          "nota": 8.55,
+          "titulo_original": "Gintama Movie: Shinyaku Benizakura-hen",
+          "genero_original": "Action, Comedy, Historical, Parody, Samurai, Sci-Fi, Shounen",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx7472-RveDgQsIZUNG.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/7472-twXDSWVrxXMT.jpg",
+          "nota_geral": 8.59
+        },
+        {
+          "id": 31964,
+          "titulo": "My Hero Academia",
+          "genero": "Ação, Comédia, Escolar, Shounen, Superpoderes",
+          "tipo": "Série",
+          "nota": 8.51,
+          "titulo_original": "Boku no Hero Academia",
+          "genero_original": "Action, Comedy, School, Shounen, Super Power",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21459-nYh85uj2Fuwr.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21459-yeVkolGKdGUV.jpg",
+          "nota_geral": 8.36
+        },
+        {
+          "id": 15197,
+          "titulo": "Code Geass: Akito the Exiled - The Wyvern Divided",
+          "genero": "Ação, Mecha, Militar",
+          "tipo": "Filme",
+          "nota": 8.46,
+          "titulo_original": "Code Geass: Boukoku no Akito 2 - Hikisakareshi Yokuryuu",
+          "genero_original": "Action, Mecha, Military",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx15197-edOzRqxHnJrd.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/15197-OSkcwbwXkSjn.jpg",
+          "nota_geral": 7.87
+        },
+        {
+          "id": 31240,
+          "titulo": "Re:ZERO -Starting Life in Another World-",
+          "genero": "Drama, Fantasia, Psicológico, Suspense",
+          "tipo": "Série",
+          "nota": 8.39,
+          "titulo_original": "Re:Zero kara Hajimeru Isekai Seikatsu",
+          "genero_original": "Drama, Fantasy, Psychological, Thriller",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21355-wRVUrGxpvIQQ.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21355-f9SjOfEJMk5P.jpg",
+          "nota_geral": 8.64
+        },
+        {
+          "id": 24415,
+          "titulo": "Kuroko's Basketball 3",
+          "genero": "Comédia, Escolar, Shounen, Esportes",
+          "tipo": "Série",
+          "nota": 8.38,
+          "titulo_original": "Kuroko no Basket 3rd Season",
+          "genero_original": "Comedy, School, Shounen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20725-DLu8VlkGFQKc.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20725-ATMoU6GgyT5G.jpg",
+          "nota_geral": 8.62
+        },
+        {
+          "id": 11577,
+          "titulo": "Steins;Gate The Movie – Load Region of Déjà Vu",
+          "genero": "Ficção científica, Suspense",
+          "tipo": "Filme",
+          "nota": 8.37,
+          "titulo_original": "Steins;Gate Movie: Fuka Ryouiki no Déjà vu",
+          "genero_original": "Sci-Fi, Thriller",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx11577-rhqsxLOAge4f.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/11577.jpg",
+          "nota_geral": 8.61
+        },
+        {
+          "id": 31580,
+          "titulo": "AJIN: Demi-Human",
+          "genero": "Ação, Terror, Mistério, Seinen, Sobrenatural",
+          "tipo": "Série",
+          "nota": 8.35,
+          "titulo_original": "Ajin",
+          "genero_original": "Action, Horror, Mystery, Seinen, Supernatural",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21341-Pyc7SkMEuGsl.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21341-v415m6GrpeZY.jpg",
+          "nota_geral": 7.78
+        },
+        {
+          "id": 32282,
+          "titulo": "Food Wars! The Second Plate",
+          "genero": "Ecchi, Escolar, Shounen",
+          "tipo": "Série",
+          "nota": 8.33,
+          "titulo_original": "Shokugeki no Souma: Ni no Sara",
+          "genero_original": "Ecchi, School, Shounen",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21518-uBqzDGIuSxJ5.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21518-kKwYXPaFO9JL.jpg",
+          "nota_geral": 8.5
+        },
+        {
+          "id": 31741,
+          "titulo": "Magi: Adventure of Sinbad",
+          "genero": "Ação, Aventura, Fantasia, Magia, Shounen",
+          "tipo": "Série",
+          "nota": 8.33,
+          "titulo_original": "Magi: Sinbad no Bouken (TV)",
+          "genero_original": "Action, Adventure, Fantasy, Magic, Shounen",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21394-yauvzIHGAoZv.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21394-wQkxIEAup8aT.jpg",
+          "nota_geral": 8.22
+        },
+        {
+          "id": 16894,
+          "titulo": "Kuroko's Basketball 2",
+          "genero": "Comédia, Escolar, Shounen, Esportes",
+          "tipo": "Série",
+          "nota": 8.27,
+          "titulo_original": "Kuroko no Basket 2nd Season",
+          "genero_original": "Comedy, School, Shounen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16894-iXt8GDs1L6dr.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16894-L8kzeV6tFSII.jpg",
+          "nota_geral": 8.58
+        }
+      ],
+      "generos_favoritos": [
+        "Ação",
+        "Aventura",
+        "Terror"
+      ]
+    },
+    {
+      "perfil": "Perfil 4",
+      "favoritos": [
+        {
+          "id": 2924,
+          "titulo": "ef: A Tale of Memories.",
+          "genero": "Drama, Mystery, Romance",
+          "tipo": "TV"
+        },
+        {
+          "id": 11981,
+          "titulo": "Mahou Shoujo Madoka★Magica Movie 3: Hangyaku no Monogatari",
+          "genero": "Drama, Magic, Psychological, Thriller",
+          "tipo": "Movie"
+        },
+        {
+          "id": 9062,
+          "titulo": "Angel Beats! Specials",
+          "genero": "Action, Comedy, School, Supernatural",
+          "tipo": "Special"
+        },
+        {
+          "id": 6408,
+          "titulo": "&quot;Bungaku Shoujo&quot; Movie",
+          "genero": "Drama, Mystery, Romance, School",
+          "tipo": "Movie"
+        }
+      ],
+      "recomendacoes": [
+        {
+          "id": 6007,
+          "titulo": "Spice and Wolf II: Wolf and the Amber Melancholy",
+          "genero": "Fantasia, Histórico, Romance",
+          "tipo": "OVA",
+          "nota": 8.28,
+          "titulo_original": "Ookami to Koushinryou II: Ookami to Kohakuiro no Yuuutsu",
+          "genero_original": "Fantasy, Historical, Romance",
+          "tipo_original": "OVA",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6007-jg9Jtl8Opqy2.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n6007-NKl2kFjFLTe6.jpg",
+          "nota_geral": 7.97
+        },
+        {
+          "id": 3702,
+          "titulo": "Detroit Metal City",
+          "genero": "Comédia, Música",
+          "tipo": "OVA",
+          "nota": 8.21,
+          "titulo_original": "Detroit Metal City",
+          "genero_original": "Comedy, Music",
+          "tipo_original": "OVA",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3702-TCo0UYxWQzYj.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/3702-91zk0nfkGfYi.png",
+          "nota_geral": 8.26
+        },
+        {
+          "id": 7785,
+          "titulo": "The Tatami Galaxy",
+          "genero": "Mistério, Psicológico, Romance",
+          "tipo": "Série",
+          "nota": 8.19,
+          "titulo_original": "Yojouhan Shinwa Taikei",
+          "genero_original": "Mystery, Psychological, Romance",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx7785-aTjIhsYva8cJ.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/7785.jpg",
+          "nota_geral": 8.65
+        },
+        {
+          "id": 32,
+          "titulo": "Neon Genesis Evangelion: The End of Evangelion",
+          "genero": "Experimental, Drama, Mecha, Psicológico, Ficção científica",
+          "tipo": "Filme",
+          "nota": 8.19,
+          "titulo_original": "Neon Genesis Evangelion: The End of Evangelion",
+          "genero_original": "Dementia, Drama, Mecha, Psychological, Sci-Fi",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx32-5JYsv0wc122I.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n32-BH9yHJBQqeOa.jpg",
+          "nota_geral": 8.45
+        },
+        {
+          "id": 6675,
+          "titulo": "Redline",
+          "genero": "Ação, Automobilismo, Ficção científica, Esportes",
+          "tipo": "Filme",
+          "nota": 8.14,
+          "titulo_original": "Redline",
+          "genero_original": "Action, Cars, Sci-Fi, Sports",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx6675-NF4tFzAxSjkj.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/6675-E49elTPWWrcl.jpg",
+          "nota_geral": 8.33
+        },
+        {
+          "id": 44,
+          "titulo": "Rurouni Kenshin OVA: Trust & Betrayal (Tsuioku-hen)",
+          "genero": "Ação, Drama, Histórico, Artes marciais, Romance, Samurai",
+          "tipo": "OVA",
+          "nota": 8.11,
+          "titulo_original": "Rurouni Kenshin: Meiji Kenkaku Romantan - Tsuioku-hen",
+          "genero_original": "Action, Drama, Historical, Martial Arts, Romance, Samurai",
+          "tipo_original": "OVA",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx44-MG5I672UbWAy.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/44-C4I2Dy8MMyy0.jpg",
+          "nota_geral": 8.83
+        },
+        {
+          "id": 16001,
+          "titulo": "Kokoro Connect ~ The OVAs",
+          "genero": "Comédia, Drama, Romance, Escolar, Cotidiano, Sobrenatural",
+          "tipo": "Especial",
+          "nota": 8.1,
+          "titulo_original": "Kokoro Connect: Michi Random",
+          "genero_original": "Comedy, Drama, Romance, School, Slice of Life, Supernatural",
+          "tipo_original": "Special",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16001-XLc5ZdWeM3fp.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16001-DDirBT9iSrGs.jpg",
+          "nota_geral": 8.19
+        },
+        {
+          "id": 22135,
+          "titulo": "Ping Pong the Animation",
+          "genero": "Psicológico, Seinen, Esportes",
+          "tipo": "Série",
+          "nota": 8.09,
+          "titulo_original": "Ping Pong The Animation",
+          "genero_original": "Psychological, Seinen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20607-fIOxVISIl0HY.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20607-AYghLMjh7reA.jpg",
+          "nota_geral": 8.67
+        },
+        {
+          "id": 3002,
+          "titulo": "Kaiji - Ultimate Survivor",
+          "genero": "Jogos, Psicológico, Seinen, Suspense",
+          "tipo": "Série",
+          "nota": 8.08,
+          "titulo_original": "Gyakkyou Burai Kaiji: Ultimate Survivor",
+          "genero_original": "Game, Psychological, Seinen, Thriller",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx3002-BExanPfxp888.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/3002-HcG6WRNYf5BC.jpg",
+          "nota_geral": 8.33
+        },
+        {
+          "id": 23327,
+          "titulo": "Space Dandy 2",
+          "genero": "Comédia, Ficção científica, Espaço",
+          "tipo": "Série",
+          "nota": 8.04,
+          "titulo_original": "Space☆Dandy 2nd Season",
+          "genero_original": "Comedy, Sci-Fi, Space",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20666-uuCrKd28BFsT.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20666-MPlCqhcmB2H4.jpg",
+          "nota_geral": 8.27
+        }
+      ],
+      "generos_favoritos": [
+        "Drama",
+        "Mistério",
+        "Romance"
+      ]
+    },
+    {
+      "perfil": "Perfil 5",
+      "favoritos": [
+        {
+          "id": 6127,
+          "titulo": "Toradora!: SOS!",
+          "genero": "Comedy",
+          "tipo": "Special"
+        },
+        {
+          "id": 4181,
+          "titulo": "Clannad: After Story",
+          "genero": "Drama, Fantasy, Romance, Slice of Life, Supernatural",
+          "tipo": "TV"
+        },
+        {
+          "id": 11553,
+          "titulo": "Toradora!: Bentou no Gokui",
+          "genero": "Comedy, Romance, School, Slice of Life",
+          "tipo": "Special"
+        },
+        {
+          "id": 8023,
+          "titulo": "Toaru Kagaku no Railgun: Motto Marutto Railgun",
+          "genero": "Comedy",
+          "tipo": "Special"
+        }
+      ],
+      "recomendacoes": [
+        {
+          "id": 30240,
+          "titulo": "Prison School",
+          "genero": "Comédia, Ecchi, Romance, Escolar, Seinen",
+          "tipo": "Série",
+          "nota": 8.26,
+          "titulo_original": "Prison School",
+          "genero_original": "Comedy, Ecchi, Romance, School, Seinen",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20807-8nFoO0AUdGsy.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20807-IHYC4Qby3dkT.jpg",
+          "nota_geral": 8.03
+        },
+        {
+          "id": 585,
+          "titulo": "Whisper of the Heart",
+          "genero": "Aventura, Drama, Fantasia, Romance, Cotidiano",
+          "tipo": "Filme",
+          "nota": 8.19,
+          "titulo_original": "Mimi wo Sumaseba",
+          "genero_original": "Adventure, Drama, Fantasy, Romance, Slice of Life",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx585-5uq7j2xNNVmN.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/585-GowCYxa1c8WR.jpg",
+          "nota_geral": 8.32
+        },
+        {
+          "id": 1953,
+          "titulo": "Code Geass: Hangyaku no Lelouch Picture Drama",
+          "genero": "Comédia, Escolar, Cotidiano",
+          "tipo": "Especial",
+          "nota": 8.17,
+          "titulo_original": "Code Geass: Hangyaku no Lelouch Picture Drama",
+          "genero_original": "Comedy, School, Slice of Life",
+          "tipo_original": "Special",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/1953.jpg",
+          "banner": null,
+          "nota_geral": 7.1
+        },
+        {
+          "id": 28171,
+          "titulo": "Food Wars!",
+          "genero": "Ecchi, Escolar, Shounen",
+          "tipo": "Série",
+          "nota": 8.17,
+          "titulo_original": "Shokugeki no Souma",
+          "genero_original": "Ecchi, School, Shounen",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20923-pNT38pjW3RFH.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20923-9tFdZ5hIrRiF.png",
+          "nota_geral": 8.61
+        },
+        {
+          "id": 16870,
+          "titulo": "The Last: Naruto the Movie",
+          "genero": "Ação, Artes marciais, Romance, Shounen, Superpoderes",
+          "tipo": "Filme",
+          "nota": 8.16,
+          "titulo_original": "The Last: Naruto the Movie",
+          "genero_original": "Action, Martial Arts, Romance, Shounen, Super Power",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16870-BD4K9rzlhCP4.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/16870-xz6KbaGC0jas.jpg",
+          "nota_geral": 7.88
+        },
+        {
+          "id": 24833,
+          "titulo": "Assassination Classroom",
+          "genero": "Ação, Comédia, Escolar, Shounen",
+          "tipo": "Série",
+          "nota": 8.15,
+          "titulo_original": "Ansatsu Kyoushitsu (TV)",
+          "genero_original": "Action, Comedy, School, Shounen",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20755-dWrhs569YGUO.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20755-D4ipww9U8YkC.jpg",
+          "nota_geral": 8.2
+        },
+        {
+          "id": 23755,
+          "titulo": "The Seven Deadly Sins",
+          "genero": "Ação, Aventura, Ecchi, Fantasia, Shounen, Sobrenatural",
+          "tipo": "Série",
+          "nota": 8.15,
+          "titulo_original": "Nanatsu no Taizai",
+          "genero_original": "Action, Adventure, Ecchi, Fantasy, Shounen, Supernatural",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20789-Ma5ouSYPkru9.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20789-qwG9GcxIrmVE.jpg",
+          "nota_geral": 8.42
+        },
+        {
+          "id": 30458,
+          "titulo": "Tokyo Ghoul: [JACK]",
+          "genero": "Ação, Drama, Terror, Escolar, Seinen, Sobrenatural",
+          "tipo": "OVA",
+          "nota": 8.13,
+          "titulo_original": "Tokyo Ghoul: &quot;Jack&quot;",
+          "genero_original": "Action, Drama, Horror, School, Seinen, Supernatural",
+          "tipo_original": "OVA",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21132-nY3Ifx1GYQ6f.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/n21132-AJU3lc6JfnMM.jpg",
+          "nota_geral": 7.71
+        },
+        {
+          "id": 31043,
+          "titulo": "ERASED",
+          "genero": "Mistério, Psicológico, Seinen, Sobrenatural",
+          "tipo": "Série",
+          "nota": 8.11,
+          "titulo_original": "Boku dake ga Inai Machi",
+          "genero_original": "Mystery, Psychological, Seinen, Supernatural",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21234-XmqW39aQ9o7O.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21234-7lfSSPoMmwr2.jpg",
+          "nota_geral": 8.65
+        },
+        {
+          "id": 29095,
+          "titulo": "The Eden of Grisaia",
+          "genero": "Drama, Harém, Psicológico, Romance",
+          "tipo": "Série",
+          "nota": 8.1,
+          "titulo_original": "Grisaia no Rakuen",
+          "genero_original": "Drama, Harem, Psychological, Romance",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21006-nJI2WD4PoUUL.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21006-z684WIz3TZcy.png",
+          "nota_geral": 8.08
+        }
+      ],
+      "generos_favoritos": [
+        "Comédia",
+        "Romance",
+        "Cotidiano"
+      ]
+    },
+    {
+      "perfil": "Perfil 6",
+      "favoritos": [
+        {
+          "id": 23283,
+          "titulo": "Zankyou no Terror",
+          "genero": "Psychological, Thriller",
+          "tipo": "TV"
+        },
+        {
+          "id": 6114,
+          "titulo": "Rainbow: Nisha Rokubou no Shichinin",
+          "genero": "Drama, Historical, Seinen, Thriller",
+          "tipo": "TV"
+        },
+        {
+          "id": 1023,
+          "titulo": "Wolf&#039;s Rain OVA",
+          "genero": "Adventure, Drama, Psychological, Sci-Fi, Supernatural",
+          "tipo": "OVA"
+        },
+        {
+          "id": 31043,
+          "titulo": "Boku dake ga Inai Machi",
+          "genero": "Mystery, Psychological, Seinen, Supernatural",
+          "tipo": "TV"
+        }
+      ],
+      "recomendacoes": [
+        {
+          "id": 32935,
+          "titulo": "HAIKYU!! 3rd Season",
+          "genero": "Comédia, Drama, Escolar, Shounen, Esportes",
+          "tipo": "Série",
+          "nota": 7.48,
+          "titulo_original": "Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou",
+          "genero_original": "Comedy, Drama, School, Shounen, Sports",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21698-RL71mr1YU5Io.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21698-jVFRIHAENS5B.jpg",
+          "nota_geral": 9.15
+        },
+        {
+          "id": 32182,
+          "titulo": "Mob Psycho 100",
+          "genero": "Ação, Comédia, Cotidiano, Sobrenatural",
+          "tipo": "Série",
+          "nota": 7.48,
+          "titulo_original": "Mob Psycho 100",
+          "genero_original": "Action, Comedy, Slice of Life, Supernatural",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21507-6YUSbh2m0N1p.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21507-Qx8bGsLXUgLo.jpg",
+          "nota_geral": 8.55
+        },
+        {
+          "id": 31741,
+          "titulo": "Magi: Adventure of Sinbad",
+          "genero": "Ação, Aventura, Fantasia, Magia, Shounen",
+          "tipo": "Série",
+          "nota": 7.47,
+          "titulo_original": "Magi: Sinbad no Bouken (TV)",
+          "genero_original": "Action, Adventure, Fantasy, Magic, Shounen",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21394-yauvzIHGAoZv.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21394-wQkxIEAup8aT.jpg",
+          "nota_geral": 8.22
+        },
+        {
+          "id": 32282,
+          "titulo": "Food Wars! The Second Plate",
+          "genero": "Ecchi, Escolar, Shounen",
+          "tipo": "Série",
+          "nota": 7.46,
+          "titulo_original": "Shokugeki no Souma: Ni no Sara",
+          "genero_original": "Ecchi, School, Shounen",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21518-uBqzDGIuSxJ5.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21518-kKwYXPaFO9JL.jpg",
+          "nota_geral": 8.5
+        },
+        {
+          "id": 31964,
+          "titulo": "My Hero Academia",
+          "genero": "Ação, Comédia, Escolar, Shounen, Superpoderes",
+          "tipo": "Série",
+          "nota": 7.45,
+          "titulo_original": "Boku no Hero Academia",
+          "genero_original": "Action, Comedy, School, Shounen, Super Power",
+          "tipo_original": "TV",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21459-nYh85uj2Fuwr.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21459-yeVkolGKdGUV.jpg",
+          "nota_geral": 8.36
+        },
+        {
+          "id": 8063,
+          "titulo": "Sekaiichi Hatsukoi OVA",
+          "genero": "Comédia, Drama, Romance, Shounen Ai",
+          "tipo": "OVA",
+          "nota": 7.42,
+          "titulo_original": "Sekaiichi Hatsukoi OVA",
+          "genero_original": "Comedy, Drama, Romance, Shounen Ai",
+          "tipo_original": "OVA",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/8063.jpg",
+          "banner": null,
+          "nota_geral": 8.18
+        },
+        {
+          "id": 32281,
+          "titulo": "Your Name.",
+          "genero": "Drama, Romance, Escolar, Sobrenatural",
+          "tipo": "Filme",
+          "nota": 7.39,
+          "titulo_original": "Kimi no Na wa.",
+          "genero_original": "Drama, Romance, School, Supernatural",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21519-SUo3ZQuCbYhJ.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/21519-1ayMXgNlmByb.jpg",
+          "nota_geral": 9.37
+        },
+        {
+          "id": 1364,
+          "titulo": "Detective Conan: Countdown to Heaven",
+          "genero": "Aventura, Comédia, Mistério, Policial, Shounen",
+          "tipo": "Filme",
+          "nota": 7.39,
+          "titulo_original": "Detective Conan Movie 05: Countdown to Heaven",
+          "genero_original": "Adventure, Comedy, Mystery, Police, Shounen",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1364-tlZLDeDo8W0z.jpg",
+          "banner": null,
+          "nota_geral": 8.25
+        },
+        {
+          "id": 28725,
+          "titulo": "The Anthem of the Heart",
+          "genero": "Drama, Romance, Escolar",
+          "tipo": "Filme",
+          "nota": 7.37,
+          "titulo_original": "Kokoro ga Sakebitagatterunda.",
+          "genero_original": "Drama, Romance, School",
+          "tipo_original": "Movie",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20968-0zFVsoFUYjeh.jpg",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20968-1ChkqEXgFAmf.jpg",
+          "nota_geral": 8.32
+        },
+        {
+          "id": 20159,
+          "titulo": "Pokémon Origins",
+          "genero": "Ação, Aventura, Comédia, Fantasia, Infantil",
+          "tipo": "Especial",
+          "nota": 7.34,
+          "titulo_original": "Pokemon: The Origin",
+          "genero_original": "Action, Adventure, Comedy, Fantasy, Kids",
+          "tipo_original": "Special",
+          "imagem": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20159-Q4VpDs7q2j3O.png",
+          "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/20159-hlRzN7QIuZhT.jpg",
+          "nota_geral": 7.94
+        }
+      ],
+      "generos_favoritos": [
+        "Psicológico",
+        "Suspense",
+        "Drama"
+      ]
+    }
+  ],
+  "metricas": [
+    {
+      "Modelo": "Média do usuário",
+      "MAE": 1.0245667324157643,
+      "RMSE": 1.3323810696709038
+    },
+    {
+      "Modelo": "Colaborativo item-item",
+      "MAE": 0.8403801801773249,
+      "RMSE": 1.1241137342713095
+    }
+  ],
+  "perfil_inicial": 0
+}

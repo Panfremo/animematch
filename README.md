@@ -1,5 +1,5 @@
 # AnimeMatch — Seu próximo anime começa aqui
-Autora: Pamela Freitas Moreira
+Autora: Panfremo
 Projeto acadêmico — IFTM, Ciência de Dados.
 Base: https://www.kaggle.com/datasets/CooperUnion/anime-recommendations-database
 Metadados visuais: AniList (direitos dos respectivos titulares).
